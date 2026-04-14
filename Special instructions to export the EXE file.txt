@@ -1,0 +1,8 @@
+
+
+Command:
+python -m PyInstaller 001_example.py --onefile -w
+
+where:
+--onefile --> export to one single file
+-w --> Hides the cmd window
